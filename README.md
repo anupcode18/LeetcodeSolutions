@@ -334,6 +334,7 @@ When revising a problem, I can use the folder to quickly review:
 | [0500-keyboard-row](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0500-keyboard-row) |
 | [0796-rotate-string](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0796-rotate-string) |
 | [0940-distinct-subsequences-ii](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0940-distinct-subsequences-ii) |
+| [1021-remove-outermost-parentheses](https://github.com/anupcode18/LeetcodeSolutions/tree/master/1021-remove-outermost-parentheses) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/anupcode18/LeetcodeSolutions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1189-maximum-number-of-balloons](https://github.com/anupcode18/LeetcodeSolutions/tree/master/1189-maximum-number-of-balloons) |
 | [1202-smallest-string-with-swaps](https://github.com/anupcode18/LeetcodeSolutions/tree/master/1202-smallest-string-with-swaps) |
@@ -477,6 +478,7 @@ When revising a problem, I can use the folder to quickly review:
 | [0232-implement-queue-using-stacks](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0232-implement-queue-using-stacks) |
 | [0503-next-greater-element-ii](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0735-asteroid-collision) |
+| [1021-remove-outermost-parentheses](https://github.com/anupcode18/LeetcodeSolutions/tree/master/1021-remove-outermost-parentheses) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/anupcode18/LeetcodeSolutions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Z Algorithm
 |  |
@@ -501,6 +503,7 @@ When revising a problem, I can use the folder to quickly review:
 | ------- |
 | [0020-valid-parentheses](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0022-generate-parentheses) |
+| [1021-remove-outermost-parentheses](https://github.com/anupcode18/LeetcodeSolutions/tree/master/1021-remove-outermost-parentheses) |
 ## Tree
 |  |
 | ------- |
