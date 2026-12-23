@@ -263,6 +263,7 @@ When revising a problem, I can use the folder to quickly review:
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/anupcode18/LeetcodeSolutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1386-cinema-seat-allocation](https://github.com/anupcode18/LeetcodeSolutions/tree/master/1386-cinema-seat-allocation) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/anupcode18/LeetcodeSolutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2262-total-appeal-of-a-string](https://github.com/anupcode18/LeetcodeSolutions/tree/master/2262-total-appeal-of-a-string) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/anupcode18/LeetcodeSolutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/anupcode18/LeetcodeSolutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
@@ -357,6 +358,7 @@ When revising a problem, I can use the folder to quickly review:
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anupcode18/LeetcodeSolutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/anupcode18/LeetcodeSolutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anupcode18/LeetcodeSolutions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/anupcode18/LeetcodeSolutions/tree/master/2262-total-appeal-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -374,6 +376,7 @@ When revising a problem, I can use the folder to quickly review:
 | [0392-is-subsequence](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0392-is-subsequence) |
 | [0940-distinct-subsequences-ii](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0940-distinct-subsequences-ii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anupcode18/LeetcodeSolutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2262-total-appeal-of-a-string](https://github.com/anupcode18/LeetcodeSolutions/tree/master/2262-total-appeal-of-a-string) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3699-number-of-zigzag-arrays-i) |
 ## Divide and Conquer
 |  |
