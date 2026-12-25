@@ -52,6 +52,7 @@ When revising a problem, I can use the folder to quickly review:
 | [1486-xor-operation-in-an-array](https://github.com/anupcode18/LeetcodeSolutions/tree/master/1486-xor-operation-in-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/anupcode18/LeetcodeSolutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/anupcode18/LeetcodeSolutions/tree/master/2029-stone-game-ix) |
+| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3360-stone-removal-game](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3536-maximum-product-of-two-digits](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3536-maximum-product-of-two-digits) |
@@ -359,6 +360,7 @@ When revising a problem, I can use the folder to quickly review:
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/anupcode18/LeetcodeSolutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anupcode18/LeetcodeSolutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/anupcode18/LeetcodeSolutions/tree/master/2262-total-appeal-of-a-string) |
+| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -571,6 +573,7 @@ When revising a problem, I can use the folder to quickly review:
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anupcode18/LeetcodeSolutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/anupcode18/LeetcodeSolutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/anupcode18/LeetcodeSolutions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Segment Tree
