@@ -65,6 +65,7 @@ When revising a problem, I can use the folder to quickly review:
 | [3870-count-commas-in-range](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -79,6 +80,7 @@ When revising a problem, I can use the folder to quickly review:
 | [3360-stone-removal-game](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -368,6 +370,7 @@ When revising a problem, I can use the folder to quickly review:
 | [3499-maximize-active-section-with-trade-i](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
