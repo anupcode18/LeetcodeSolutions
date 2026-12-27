@@ -45,6 +45,7 @@ When revising a problem, I can use the folder to quickly review:
 | [0231-power-of-two](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0268-missing-number) |
+| [0486-predict-the-winner](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [1201-ugly-number-iii](https://github.com/anupcode18/LeetcodeSolutions/tree/master/1201-ugly-number-iii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/anupcode18/LeetcodeSolutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -109,6 +110,7 @@ When revising a problem, I can use the folder to quickly review:
 | [0143-reorder-list](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0231-power-of-two) |
+| [0486-predict-the-winner](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0486-predict-the-winner) |
 ## Array
 |  |
 | ------- |
@@ -144,6 +146,7 @@ When revising a problem, I can use the folder to quickly review:
 | [0283-move-zeroes](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0283-move-zeroes) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0485-max-consecutive-ones) |
+| [0486-predict-the-winner](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0486-predict-the-winner) |
 | [0500-keyboard-row](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0500-keyboard-row) |
 | [0503-next-greater-element-ii](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0503-next-greater-element-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0628-maximum-product-of-three-numbers) |
@@ -382,6 +385,7 @@ When revising a problem, I can use the folder to quickly review:
 | [0118-pascals-triangle](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0392-is-subsequence) |
+| [0486-predict-the-winner](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0486-predict-the-winner) |
 | [0940-distinct-subsequences-ii](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0940-distinct-subsequences-ii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anupcode18/LeetcodeSolutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/anupcode18/LeetcodeSolutions/tree/master/2262-total-appeal-of-a-string) |
@@ -602,10 +606,12 @@ When revising a problem, I can use the folder to quickly review:
 ## Minimax
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0486-predict-the-winner) |
 | [2029-stone-game-ix](https://github.com/anupcode18/LeetcodeSolutions/tree/master/2029-stone-game-ix) |
 ## Game Theory
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0486-predict-the-winner) |
 | [2029-stone-game-ix](https://github.com/anupcode18/LeetcodeSolutions/tree/master/2029-stone-game-ix) |
 ## Nim Game
 |  |
@@ -614,6 +620,7 @@ When revising a problem, I can use the folder to quickly review:
 ## Zero-Sum Game
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0486-predict-the-winner) |
 | [2029-stone-game-ix](https://github.com/anupcode18/LeetcodeSolutions/tree/master/2029-stone-game-ix) |
 ## Euclidean Algorithm
 |  |
