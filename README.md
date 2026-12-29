@@ -547,6 +547,7 @@ When revising a problem, I can use the folder to quickly review:
 | [0111-minimum-depth-of-binary-tree](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0112-path-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/anupcode18/LeetcodeSolutions/tree/master/1202-smallest-string-with-swaps) |
+| [3310-remove-methods-from-project](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -556,6 +557,7 @@ When revising a problem, I can use the folder to quickly review:
 | [0112-path-sum](https://github.com/anupcode18/LeetcodeSolutions/tree/master/0112-path-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/anupcode18/LeetcodeSolutions/tree/master/1202-smallest-string-with-swaps) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/anupcode18/LeetcodeSolutions/tree/master/2812-find-the-safest-path-in-a-grid) |
+| [3310-remove-methods-from-project](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3310-remove-methods-from-project) |
 ## Binary Tree
 |  |
 | ------- |
@@ -652,4 +654,8 @@ When revising a problem, I can use the folder to quickly review:
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/anupcode18/LeetcodeSolutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Graph Theory
+|  |
+| ------- |
+| [3310-remove-methods-from-project](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3310-remove-methods-from-project) |
 <!---LeetCode Topics End-->
