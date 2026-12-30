@@ -3,10 +3,17 @@ class Solution:
         if len(s) != len(t):
             return False
 
-        for i in set(s):
-            if s.count(i) != t.count(i):
+        count = {}
+        for ch in s:
+            count[ch] = count.get(ch, 0) + 1
+        for ch in t:
+            count[ch] = count.get(ch,0) - 1
+
+        for n in count.values():
+            if n != 0:
                 return False
         return True
+        
         
         
             
