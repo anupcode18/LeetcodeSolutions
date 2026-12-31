@@ -657,5 +657,6 @@ When revising a problem, I can use the folder to quickly review:
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/anupcode18/LeetcodeSolutions/tree/master/1791-find-center-of-star-graph) |
 | [3310-remove-methods-from-project](https://github.com/anupcode18/LeetcodeSolutions/tree/master/3310-remove-methods-from-project) |
 <!---LeetCode Topics End-->
